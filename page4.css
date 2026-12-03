@@ -1,0 +1,103 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+     
+}
+body{
+    background-color:#fff;
+    height:100%;
+    font-family:"Docis" Arial sans-serif;
+}
+#entete {
+    background-color: #048C26 ;
+    width:100%;
+    text-align:center;
+    color:#fff;
+    font-size:30px;
+    padding:15px;
+}
+nav{
+    background-color:#fff;
+    display:flex;
+    width:100%;
+    height:100px;
+    padding-left:80px;
+    gap:10px;
+}
+nav img{
+    padding-right:100px;
+}
+nav p{
+    padding:50px;
+
+}
+#div1{
+    display:flex;
+    margin-left:12px;
+    gap:100px;
+}
+#div1 a{
+    color:green;
+    text-decoration:none;
+}
+#div1 h1{
+ text-align:center;
+}
+h1 em{
+    font-size:19px;
+}
+.images{
+    margin-left:20px;
+    height:300px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    grid-template-areas:
+    "a b c"
+    "d e f"
+
+}
+#img1{
+    grid-area:a;
+    width:300px;
+    height:200px;
+
+}
+#nomImg1{
+    grid-area:d;
+}
+#img2{
+    grid-area:b;
+    width:300px;
+    height:200px;
+}
+#nomImg2{
+    grid-area:e;
+}
+.image2{
+    display:flex;
+    height:200;
+   margin-left:50px;
+    gap:80px;
+    align-items:center;
+   }
+#imga{
+    grid-area:c;
+    height:200px;
+    width:300px;
+}
+#noma{
+    grid-area:f
+
+}
+.image2 video{
+    grid-area:b;
+    width:400px;
+}
+em{
+    text-align:center;
+    font-size:19px;
+    background-color:#B0C1C6;
+    padding:20px;
+    border-radius:8px;
+}

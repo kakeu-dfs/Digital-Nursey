@@ -27,7 +27,12 @@ nav img{
 }
 nav p{
     padding:50px;
-
+    
+}
+#ts a{
+    text-decoration:none;
+    padding:50px;
+    color:black
 }
 .section1{
     background-image :url(image/0992c1ca868db1bcdca7f30b82340688e1348535ff9a5886391d9b08db6475ca.png);
@@ -57,6 +62,14 @@ nav p{
 .page{
     color:#114444;
     font-size:50px;
+    
+
+}
+@keyframe ani{
+
+to{
+
+}
 
 }
 .section2 p{
@@ -74,7 +87,8 @@ nav p{
     padding:20px;
     font-size:20px;
     border-radius:30px;
-    color:#7c7c7c
+    color:#7c7c7c;
+    animation: ani 2.5s linear infinite;
 }
 .image{
     padding:50px;
@@ -106,7 +120,7 @@ nav p{
 }
 #semi{
     grid-area:f;
-    width:100px;
+    width:200px;
     height:20px;
      text-align:center;
 }
@@ -128,7 +142,7 @@ nav p{
 }
 #repiq{
     grid-area:h;
-    width:150px;
+    width:200px;
     height:20px;
      text-align:center;
 }
