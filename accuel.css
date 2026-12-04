@@ -1,9 +1,16 @@
+@keyframes  monter-descendre{
+
+0%{ transform: translateY(0);}
+50%{transform: translateY(-15px);}
+100%{transform: translateY(0);}
+}
 *{
     box-sizing:border-box;
     margin:0;
     padding:0;
      
 }
+
 #entete {
     background-color: #048C26 ;
     width:100%;
@@ -19,8 +26,8 @@ nav{
     height:100px;
     padding-left:80px;
     gap:10px;
-   
-   
+    position:sticky;
+    top:0;
 }
 nav img{
     padding-right:100px;
@@ -29,11 +36,12 @@ nav p{
     padding:50px;
     
 }
-#ts a{
-    text-decoration:none;
-    padding:50px;
+nav a{text-decoration:none;
+     padding:0px;
     color:black
+
 }
+
 .section1{
     background-image :url(image/0992c1ca868db1bcdca7f30b82340688e1348535ff9a5886391d9b08db6475ca.png);
     height:100vh;
@@ -47,12 +55,14 @@ nav p{
 
     
 }
+
 .section1 p{
     background-color:rgba(97, 95, 95, 0.5);
     width:80%;
     height:80%;
     padding-top:250px;
     margin:20px;
+    transform:scale(1.009)
 }
 .section2{
     background-color:#fff;
@@ -62,23 +72,14 @@ nav p{
 .page{
     color:#114444;
     font-size:50px;
-    
-
-}
-@keyframe ani{
-
-to{
-
-}
-
 }
 .section2 p{
     color:#0d1111;
     font-size:19px;
 
 }
-#boutton{
-    background-color:#d9d9d9;
+.boutton{
+    background-color:#5fe2b6;
     width:40vw;
     margin-left:500px;
     margin-right:500px;
@@ -87,8 +88,12 @@ to{
     padding:20px;
     font-size:20px;
     border-radius:30px;
-    color:#7c7c7c;
-    animation: ani 2.5s linear infinite;
+    color:#72e5d4;
+    display:inline-block;
+    animation: monter-descendre 1s ease-in-out infinite;
+}
+.boutton{
+    
 }
 .image{
     padding:50px;
@@ -99,30 +104,41 @@ to{
     grid-template-rows: repeat(2, 1fr);
     grid-template-areas:
     "a b c d"
-    "e f g h"
-    
+    "e f g h";
+    transition:transform 0.2s box-shadow 0.2s;
+    cursor:pointer;
+     justify-content: center;
+     justify-items: center;
 }
+
+
 #image1{
     grid-area:a;
     width:200px;
     height:200px;
+    transition:transform 0.2s;
+    position:relative;
+    cursor:pointer;
+    animation: apparition 0.8s ease-out both
 }
+
 #prepa{
     grid-area:e;
-     width:150px;
-    height:20px;
-    text-align:center;
+     width:200px;
+   padding:10px;
 }
 #image2{
     grid-area:b;
     width:200px;
     height:200px;
+    
 }
 #semi{
     grid-area:f;
     width:200px;
     height:20px;
      text-align:center;
+     padding-left:10px
 }
 #image3{
     grid-area:c;
@@ -134,6 +150,7 @@ to{
     width:200px;
     height:20px;
      text-align:center;
+     padding-left:10px
 }
 #image4{
     grid-area:d;
@@ -145,6 +162,7 @@ to{
     width:200px;
     height:20px;
      text-align:center;
+     padding-left:10px
 }
 footer{
     background-color:#072307;
@@ -154,4 +172,19 @@ footer{
     text-align:center;
     line-height:1.7;
     margin-bottom:100px;
+}
+a:hover{
+        color:rgb(75, 55, 55);
+        background:rgb(123, 236, 163);
+        border-radius:12px;
+        transition:transform 0.2s;
+        cursor:pointer;
+        transform:translateY(-20px)
+    }
+#boutton {
+  animation: 4s linear 0s infinite alternate }
+  @media (hover: hover) {
+  .section1:hover {
+    transform: translateX(-5px);
+  }
 }
