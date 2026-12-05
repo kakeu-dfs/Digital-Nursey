@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width" />
+        <title>Digital Nursey page2</title>
+        <link rel="stylesheet" href="suivi.css">
+    </head>
+    <body>
+        <div id="entete">
+            <p>Nous inventons aujourd’hui l’agriculture de demain
+            </p>
+        </div>
+        <nav>
+            <img src="image/file_00000000be608243a1d774ed2603a850.png" alt="logo">
+            <p>FICHES TECHNIQUES</p>
+            <p>SUIVI DES CULTURES</p>
+             <p id="ts"><a href="page2.html">TOUT SAVOIR SUR LA TOMATE</a></p>
+            <p><a href="page7.html">À PROPOS</a></p>
+        </nav>
+        <h1>Suivi des cultures</h1>
+        <h5>Notez vos observations. Elle reste afficher tant que la page est ouverte.</h5>
+        <table>
+            <tr id="tete">
+            <th>Date</th>
+             <th>Étape</th>
+             <th>Hauteur (cm)</th>
+             <th>Observation</th> 
+            </tr>
+        <tr>
+            <td>J0</td>
+            <td>Semis</td>
+            <td>0</td>
+            <td>02 graines par poquet</td>
+        </tr>
+        <tr>
+            <td>J8</td>
+            <td>Levée</td>
+            <td>3</td>
+            <td>Plantules régulières</td>
+        </tr>
+        <tr></tr>
+        </table>
+        <form>
+            <div>
+                <label for="date">Date</label>
+                <input id="date" name="date" type="date" required>
+            </div>
+            <div>
+                <label for="etape">Étape</label>
+                <select id="etape" name="etape">
+                    <option>Substrat</option>
+                    <option>Semis</option>
+                    <option>Entretien</option>
+                    <option>Repiquage</option>
+                </select>
+            </div>
+            <div>
+                <label for="hauteur">Hauteur (cm)</label>
+                <input id="hauteur" name="hauteur" type="number" min="0" step="0.5" required>
+            </div>
+            <div>
+                <label for="note">Observation</label>
+                <input id="note" name="note" type="text" required>
+            </div>
+            <button id="btn" type="submit">Ajouter</button>
+        </form>
+        <footer>
+                <p>
+                    Plant Digital Nursery - Projet 2 - Digital Farming School
+                </p>
+                <p>
+                    Pour aller plus loin :<a href="https://www.fao.org/home/f" target="blank" rel="noopener"> FAO</a>
+                    <a href="https://cnra.ci/" target="blank" rel="noopener"> CNRA</a>
+                     <a href="https://www.cirad.fr/" target="blank" rel="noopener"> CIRAD</a>
+                </p>
+        </footer>
+    
+
+    </body>
+</html>
