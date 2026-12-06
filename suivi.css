@@ -78,6 +78,7 @@ form >div{
     display:flex;
     flex-direction:column;
     text-align:center;
+    margin-bottom:100px;
 }
 input{
     padding:10px;
@@ -92,6 +93,8 @@ input{
     margin-top:20px;
     color:#fff;
     font-size:bold;
+     margin-bottom:100px;
+
 }
 footer{
     background-color:#072307;
@@ -100,7 +103,7 @@ footer{
     padding:20px;
     text-align:center;
     line-height:1.7;
-    margin-bottom:1px;
+    margin-bottom:px;
    
 }
 footer a{

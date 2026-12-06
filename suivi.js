@@ -10,17 +10,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const corps = table.querySelector('tbody'); 
 
     form.addEventListener('submit', evenement => { 
+        //eviter le rafraichissement de la page après soumission 
         evenement.preventDefault(); 
         const ligne = document.createElement('tr');
         form.querySelectorAll('input, select, textarea').forEach(champ => {
-      if (champ.type === 'submit' || champ.type === 'button') return;
+      if (champ.type === 'submit') return;
        let valeur = champ.value.trim();
-            
+            //creer une nouvelle cellule
         const cellule = document.createElement('td');
          cellule.textContent = valeur; 
           ligne.appendChild(cellule);                       
     });
-    corps.appendChild(ligne);                         
+                             
      form.reset();
      form.querySelector('input, select').focus();  
       });
