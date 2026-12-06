@@ -1,9 +1,9 @@
     const table = document.querySelector('table');
     const form = document.querySelector('form');
-
+//Le on dit programme d'attendre le chargement du html
 document.addEventListener('DOMContentLoaded', () => { 
     if (!table || !form) return; 
-
+//parcourrir les lignes de tableau et pour supprimer les lignes en dehors de l'entête
     table.querySelectorAll('tr').forEach(tr => { 
         if (!tr.querySelector('th')) tr.remove()})
             //le navigateur doit creer un 
