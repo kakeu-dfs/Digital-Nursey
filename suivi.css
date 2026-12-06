@@ -48,8 +48,15 @@ table{
     margin-left: auto;
     margin-right:auto;
     text-align:center; 
-    margin-top:25px;
-    margin-bottom:20px;
+    margin-top:50px;
+    margin-bottom:50px;
+}
+#retour a{
+    color:green;
+    text-decoration:none;
+    background-color: rgb(227, 237, 227);
+    padding:5px;
+    border-radius:8px;
 }
 td, th{
   
@@ -61,26 +68,30 @@ th{
 }
 form{
     margin-top:25px;
-    margin-bottom:25px;
+    margin-bottom:50px;
     display:flex;
     justify-content:center;
     gap:25px;
+    align-items:center;
 }
 form >div{
     display:flex;
     flex-direction:column;
     text-align:center;
-
 }
 input{
     padding:10px;
     border-radius:12px;
 }
 #btn{
-    padding-left:10px;
-    padding-right:10px;
+    padding-left:50px;
+    padding-right:50px;
     border-radius:12px;
     background-color:#048c26;
+    height:30px;
+    margin-top:20px;
+    color:#fff;
+    font-size:bold;
 }
 footer{
     background-color:#072307;
@@ -89,7 +100,7 @@ footer{
     padding:20px;
     text-align:center;
     line-height:1.7;
-    margin-bottom:100px;
+    margin-bottom:1px;
    
 }
 footer a{
@@ -105,5 +116,5 @@ a:hover{
     }
     nav a{text-decoration:none;
      padding:0px;
-    color:black
+    color:black;
 }

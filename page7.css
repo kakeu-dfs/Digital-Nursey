@@ -29,7 +29,7 @@ nav img{
     padding-right:100px;
 }
 nav p{
-    padding:30px;}
+    padding:50px;}
 #h{ font-size:50px;
     color:#114411;
     padding:50px;
@@ -105,5 +105,5 @@ nav a{text-decoration:none;
     color:black}
     a:hover{
         color:white;
-        background:black;
+        background:rgb(60, 232, 126);
     }

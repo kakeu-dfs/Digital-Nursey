@@ -8,7 +8,7 @@
     box-sizing:border-box;
     margin:0;
     padding:0;
-     
+     font-family:"Dosis" Arial sans-serif;
 }
 
 #entete {
@@ -51,8 +51,8 @@ nav a{text-decoration:none;
     color:#fff;
     display:flex;
     justify-content:center;
-    align-items:center
-
+    align-items:center;
+    
     
 }
 
@@ -62,7 +62,9 @@ nav a{text-decoration:none;
     height:80%;
     padding-top:250px;
     margin:20px;
-    transform:scale(1.009)
+    transform:scale(1.05);
+    border-radius:12px;
+
 }
 .section2{
     background-color:#fff;
@@ -110,8 +112,6 @@ nav a{text-decoration:none;
      justify-content: center;
      justify-items: center;
 }
-
-
 #image1{
     grid-area:a;
     width:200px;
@@ -119,7 +119,8 @@ nav a{text-decoration:none;
     transition:transform 0.2s;
     position:relative;
     cursor:pointer;
-    animation: apparition 0.8s ease-out both
+    animation: apparition 0.8s ease-out both;
+    object-fit:cover;
 }
 
 #prepa{
@@ -131,7 +132,7 @@ nav a{text-decoration:none;
     grid-area:b;
     width:200px;
     height:200px;
-    
+    object-fit:cover;
 }
 #semi{
     grid-area:f;
@@ -144,6 +145,7 @@ nav a{text-decoration:none;
     grid-area:c;
      width:200px;
     height:200px;
+    object-fit:cover;
 }
 #suivi{
     grid-area:g;
@@ -156,6 +158,7 @@ nav a{text-decoration:none;
     grid-area:d;
     width:200px;
     height:200px;
+    object-fit:cover;
 }
 #repiq{
     grid-area:h;
@@ -171,7 +174,7 @@ footer{
     padding:20px;
     text-align:center;
     line-height:1.7;
-    margin-bottom:100px;
+    margin-bottom:0px;
 }
 a:hover{
         color:rgb(75, 55, 55);

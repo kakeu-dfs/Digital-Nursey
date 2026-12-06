@@ -54,8 +54,11 @@ h1 em{
     grid-template-columns:repeat(3, 1fr);
     grid-template-areas:
     "a b c"
-    "d e f"
-
+    "d e f";
+    transition:transform 0.4s;
+}
+.images img:hover{
+    transform:scale(1.009)
 }
 #img1{
     grid-area:a;
@@ -108,12 +111,12 @@ footer{
     padding:20px;
     text-align:center;
     line-height:1.7;
-    margin-bottom:100px;
+    margin-bottom:00px;
 }
 nav a{text-decoration:none;
      padding:0px;
     color:black}
     a:hover{
         color:white;
-        background:black;
+        background:rgb(100, 245, 153);
     }

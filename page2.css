@@ -64,7 +64,7 @@ nav p{
     "a b"
     "c d";
 }
-#div2:hover{
+#div2 img:hover{
     transform:scale(1.009)
 }
 #image1{
@@ -102,12 +102,12 @@ footer{
     padding:20px;
     text-align:center;
     line-height:1.7;
-    margin-bottom:100px;
+    margin-bottom:0px;
 }
 nav a{text-decoration:none;
      padding:0px;
     color:black}
     a:hover{
         color:white;
-        background:black;
+        background:rgb(132, 192, 143);
     }
